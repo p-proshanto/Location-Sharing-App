@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "374980099606",
+    "project_id": "posanto-0606",
+    "storage_bucket": "posanto-0606.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:374980099606:android:088de0df836d640d8c3f37",
+        "android_client_info": {
+          "package_name": "com.example.posanto_0606_locationshareingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn5e9gxkmB9tUUQmE_wxhAYGi-uHuSJF4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
